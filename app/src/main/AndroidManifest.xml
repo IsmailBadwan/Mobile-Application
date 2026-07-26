@@ -12,6 +12,30 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Final_project">
         <activity
+            android:name=".GenresActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WatchHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WatchListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UpcomingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TopRatedActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TrendingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MenuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SearchActivity"
+            android:exported="false" />
+        <activity
             android:name=".ForgotPasswordActivity"
             android:exported="false" />
         <activity
