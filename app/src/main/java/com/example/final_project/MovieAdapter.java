@@ -14,8 +14,19 @@ import java.util.ArrayList;
 
 public class MovieAdapter extends ArrayAdapter<Movie> {
 
+    boolean showHeart;
+    boolean showDownload;
+
     public MovieAdapter(Context context, ArrayList<Movie> movies) {
         super(context, 0, movies);
+        this.showHeart = false;
+        this.showDownload = false;
+    }
+
+    public MovieAdapter(Context context, ArrayList<Movie> movies, boolean showHeart, boolean showDownload) {
+        super(context, 0, movies);
+        this.showHeart = showHeart;
+        this.showDownload = showDownload;
     }
 
     @NonNull
@@ -30,10 +41,15 @@ public class MovieAdapter extends ArrayAdapter<Movie> {
         ImageView imgCover = convertView.findViewById(R.id.imgCover);
         TextView txtMovieName = convertView.findViewById(R.id.txtMovieName);
         TextView txtMovieRate = convertView.findViewById(R.id.txtMovieRate);
+        ImageView imgHeart = convertView.findViewById(R.id.imgHeart);
+        ImageView imgDownload = convertView.findViewById(R.id.imgDownload);
 
         imgCover.setImageResource(movie.getCoverImage());
         txtMovieName.setText(movie.getName());
         txtMovieRate.setText(movie.getRate());
+
+        imgHeart.setVisibility(showHeart ? View.VISIBLE : View.GONE);
+        imgDownload.setVisibility(showDownload ? View.VISIBLE : View.GONE);
 
         return convertView;
     }

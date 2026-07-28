@@ -24,9 +24,9 @@ public class UpcomingActivity extends AppCompatActivity {
         imgBack = findViewById(R.id.imgBack);
 
         movieList = new ArrayList<>();
-        movieList.add(new Movie("Avatar 3", "?", R.drawable.logo));
-        movieList.add(new Movie("Mission Impossible 9", "?", R.drawable.logo));
-        movieList.add(new Movie("Zombieland 3", "?", R.drawable.logo));
+        movieList.add(new Movie("Avatar 3", "?", R.drawable.placeholder_cover));
+        movieList.add(new Movie("Mission Impossible 9", "?", R.drawable.placeholder_cover));
+        movieList.add(new Movie("Zombieland 3", "?", R.drawable.placeholder_cover));
 
         movieAdapter = new MovieAdapter(this, movieList);
         listUpcoming.setAdapter(movieAdapter);

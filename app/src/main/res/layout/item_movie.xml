@@ -55,4 +55,22 @@
 
     </LinearLayout>
 
+    <ImageView
+        android:id="@+id/imgHeart"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:src="@drawable/ic_favorite"
+        app:tint="@color/purple"
+        android:visibility="gone"
+        android:contentDescription="Favorite" />
+
+    <ImageView
+        android:id="@+id/imgDownload"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:src="@drawable/ic_download"
+        app:tint="@color/purple"
+        android:visibility="gone"
+        android:contentDescription="Download" />
+
 </LinearLayout>

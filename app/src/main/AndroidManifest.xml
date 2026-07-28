@@ -12,6 +12,27 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Final_project">
         <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DownloadActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FavoriteActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AboutUsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ContactUsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ActorsActivity"
+            android:exported="false" />
+        <activity
             android:name=".GenresActivity"
             android:exported="false" />
         <activity

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/light_background">
+
+    <!-- TOP BAR: back icon + title -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:background="@color/white">
+
+        <ImageView
+            android:id="@+id/imgBack"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/ic_back"
+            app:tint="@color/purple"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Settings"
+            android:textColor="@color/purple"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- SCROLLABLE SETTINGS LIST -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/itemLanguage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Language"
+                android:textColor="@color/blue_violet"
+                android:textSize="15sp"
+                android:padding="10dp" />
+
+            <TextView
+                android:id="@+id/itemNotifications"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Notifications"
+                android:textColor="@color/blue_violet"
+                android:textSize="15sp"
+                android:padding="10dp" />
+
+            <TextView
+                android:id="@+id/itemClearHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Clear Watch History"
+                android:textColor="@color/blue_violet"
+                android:textSize="15sp"
+                android:padding="10dp" />
+
+
+
+            <TextView
+                android:id="@+id/itemRateApp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rate App"
+                android:textColor="@color/blue_violet"
+                android:textSize="15sp"
+                android:padding="10dp" />
+
+            <TextView
+                android:id="@+id/itemShareApp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Share App"
+                android:textColor="@color/blue_violet"
+                android:textSize="15sp"
+                android:padding="10dp" />
+
+
+
+            <TextView
+                android:id="@+id/itemPrivacyPolicy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Privacy Policy"
+                android:textColor="@color/blue_violet"
+                android:textSize="15sp"
+                android:padding="10dp" />
+
+            <TextView
+                android:id="@+id/itemCookiesPolicy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cookies Policy"
+                android:textColor="@color/blue_violet"
+                android:textSize="15sp"
+                android:padding="10dp" />
+
+            <TextView
+                android:id="@+id/itemFeedback"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Feedback"
+                android:textColor="@color/blue_violet"
+                android:textSize="15sp"
+                android:padding="10dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

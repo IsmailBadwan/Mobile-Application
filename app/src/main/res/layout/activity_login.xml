@@ -21,7 +21,12 @@
         android:hint="Email"
         android:inputType="textEmailAddress"
         android:padding="12dp"
-        android:layout_marginBottom="12dp" />
+        android:layout_marginBottom="12dp"
+        android:textColorHint="@color/hint_gray"
+        android:textColor="@color/text_dark"
+
+
+        />
 
     <EditText
         android:id="@+id/editPassword"
@@ -30,7 +35,11 @@
         android:hint="Password"
         android:inputType="textPassword"
         android:padding="12dp"
-        android:layout_marginBottom="20dp" />
+        android:layout_marginBottom="20dp"
+        android:textColorHint="@color/hint_gray"
+        android:textColor="@color/text_dark"
+
+        />
 
     <Button
         android:id="@+id/btnLogin"

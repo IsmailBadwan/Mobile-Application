@@ -31,7 +31,11 @@
             android:layout_marginStart="12dp"
             android:hint="Search movies..."
             android:padding="10dp"
-            android:background="@android:color/transparent" />
+            android:background="@android:color/transparent"
+            android:textColorHint="@color/hint_gray"
+            android:textColor="@color/text_dark"
+
+            />
 
     </LinearLayout>
 

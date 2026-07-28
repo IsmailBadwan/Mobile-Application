@@ -6,7 +6,7 @@
     android:orientation="vertical"
     android:background="@color/light_background">
 
-    <!-- TOP BAR: back icon only -->
+    <!-- TOP BAR: back icon + title -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -22,6 +22,7 @@
             android:src="@drawable/ic_back"
             app:tint="@color/purple"
             android:contentDescription="Back" />
+
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -54,33 +55,82 @@
                 android:textSize="16sp"
                 android:layout_marginBottom="10dp" />
 
-            <TextView
+            <LinearLayout
                 android:id="@+id/itemTrending"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Trending"
-                android:textColor="@color/blue_violet"
-                android:textSize="15sp"
-                android:padding="10dp" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp">
 
-            <TextView
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_trending"
+                    app:tint="@color/blue_violet"
+                    android:contentDescription="Trending" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:text="Trending"
+                    android:textColor="@color/blue_violet"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
                 android:id="@+id/itemTopRated"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Top Rated"
-                android:textColor="@color/blue_violet"
-                android:textSize="15sp"
-                android:padding="10dp" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp">
 
-            <TextView
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_top_rated"
+                    app:tint="@color/blue_violet"
+                    android:contentDescription="Top Rated" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:text="Top Rated"
+                    android:textColor="@color/blue_violet"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
                 android:id="@+id/itemUpcoming"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Upcoming"
-                android:textColor="@color/blue_violet"
-                android:textSize="15sp"
-                android:padding="10dp"
-                android:layout_marginBottom="16dp" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_upcoming"
+                    app:tint="@color/blue_violet"
+                    android:contentDescription="Upcoming" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:text="Upcoming"
+                    android:textColor="@color/blue_violet"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <!-- DIVIDER -->
             <View
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
@@ -98,24 +148,57 @@
                 android:textSize="16sp"
                 android:layout_marginBottom="10dp" />
 
-            <TextView
+            <LinearLayout
                 android:id="@+id/itemWatchList"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Watch List"
-                android:textColor="@color/blue_violet"
-                android:textSize="15sp"
-                android:padding="10dp" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp">
 
-            <TextView
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_watchlist"
+                    app:tint="@color/blue_violet"
+                    android:contentDescription="Watch List" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:text="Watch List"
+                    android:textColor="@color/blue_violet"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
                 android:id="@+id/itemWatchHistory"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Watch History"
-                android:textColor="@color/blue_violet"
-                android:textSize="15sp"
-                android:padding="10dp"
-                android:layout_marginBottom="16dp" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_history"
+                    app:tint="@color/blue_violet"
+                    android:contentDescription="Watch History" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:text="Watch History"
+                    android:textColor="@color/blue_violet"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <!-- DIVIDER -->
             <View
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
@@ -133,33 +216,57 @@
                 android:textSize="16sp"
                 android:layout_marginBottom="10dp" />
 
-            <TextView
+            <LinearLayout
                 android:id="@+id/itemGenres"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Genres"
-                android:textColor="@color/blue_violet"
-                android:textSize="15sp"
-                android:padding="10dp" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp">
 
-            <TextView
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_genres"
+                    app:tint="@color/blue_violet"
+                    android:contentDescription="Genres" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:text="Genres"
+                    android:textColor="@color/blue_violet"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
                 android:id="@+id/itemActors"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Actors"
-                android:textColor="@color/blue_violet"
-                android:textSize="15sp"
-                android:padding="10dp" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp">
 
-            <TextView
-                android:id="@+id/itemDirectors"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Directors"
-                android:textColor="@color/blue_violet"
-                android:textSize="15sp"
-                android:padding="10dp"
-                android:layout_marginBottom="16dp" />
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_actors"
+                    app:tint="@color/blue_violet"
+                    android:contentDescription="Actors" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:text="Actors"
+                    android:textColor="@color/blue_violet"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <!-- DIVIDER -->
             <View
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
@@ -177,42 +284,106 @@
                 android:textSize="16sp"
                 android:layout_marginBottom="10dp" />
 
-            <TextView
+            <LinearLayout
                 android:id="@+id/itemSettings"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Settings"
-                android:textColor="@color/blue_violet"
-                android:textSize="15sp"
-                android:padding="10dp" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp">
 
-            <TextView
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_settings"
+                    app:tint="@color/blue_violet"
+                    android:contentDescription="Settings" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:text="Settings"
+                    android:textColor="@color/blue_violet"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
                 android:id="@+id/itemContactUs"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Contact Us"
-                android:textColor="@color/blue_violet"
-                android:textSize="15sp"
-                android:padding="10dp" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp">
 
-            <TextView
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_contact"
+                    app:tint="@color/blue_violet"
+                    android:contentDescription="Contact Us" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:text="Contact Us"
+                    android:textColor="@color/blue_violet"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
                 android:id="@+id/itemAboutUs"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="About Us"
-                android:textColor="@color/blue_violet"
-                android:textSize="15sp"
-                android:padding="10dp" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp">
 
-            <TextView
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_about"
+                    app:tint="@color/blue_violet"
+                    android:contentDescription="About Us" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:text="About Us"
+                    android:textColor="@color/blue_violet"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
                 android:id="@+id/itemLogout"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Logout"
-                android:textColor="@color/purple"
-                android:textStyle="bold"
-                android:textSize="15sp"
-                android:padding="10dp" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_logout"
+                    app:tint="@color/purple"
+                    android:contentDescription="Logout" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:text="Logout"
+                    android:textColor="@color/purple"
+                    android:textStyle="bold"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
 
         </LinearLayout>
 

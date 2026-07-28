@@ -43,7 +43,7 @@ public class GenresActivity extends AppCompatActivity {
         TextView txtMovieName = row.findViewById(R.id.txtMovieName);
         TextView txtMovieRate = row.findViewById(R.id.txtMovieRate);
 
-        imgCover.setImageResource(R.drawable.logo);
+        imgCover.setImageResource(R.drawable.placeholder_cover);
         txtMovieName.setText(name);
         txtMovieRate.setText(rate);
     }

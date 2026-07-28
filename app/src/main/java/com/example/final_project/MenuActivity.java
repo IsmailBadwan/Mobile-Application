@@ -75,5 +75,33 @@ public class MenuActivity extends AppCompatActivity {
                 startActivity(intent);
             }
         });
+        findViewById(R.id.itemActors).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(MenuActivity.this, ActorsActivity.class);
+                startActivity(intent);
+            }
+        });
+        findViewById(R.id.itemSettings).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(MenuActivity.this, SettingsActivity.class);
+                startActivity(intent);
+            }
+        });
+        findViewById(R.id.itemContactUs).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(MenuActivity.this, ContactUsActivity.class);
+                startActivity(intent);
+            }
+        });
+        findViewById(R.id.itemAboutUs).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(MenuActivity.this, AboutUsActivity.class);
+                startActivity(intent);
+            }
+        });
     }
 }
