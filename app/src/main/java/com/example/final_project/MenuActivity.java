@@ -103,5 +103,12 @@ public class MenuActivity extends AppCompatActivity {
                 startActivity(intent);
             }
         });
+        findViewById(R.id.itemPopular).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(MenuActivity.this, PopularActivity.class);
+                startActivity(intent);
+            }
+        });
     }
 }

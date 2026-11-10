@@ -130,6 +130,31 @@
 
             </LinearLayout>
 
+            <LinearLayout
+                android:id="@+id/itemPopular"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_star"
+                    app:tint="@color/blue_violet"
+                    android:contentDescription="Most Popular" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:text="Most Popular"
+                    android:textColor="@color/blue_violet"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
             <!-- DIVIDER -->
             <View
                 android:layout_width="match_parent"
