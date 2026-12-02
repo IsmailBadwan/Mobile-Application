@@ -111,4 +111,26 @@ public class MenuActivity extends AppCompatActivity {
             }
         });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setText(this, R.id.txtScreenTitle, "Menu", "القائمة", 20);
+        AppPrefs.setText(this, R.id.txtMainHeader, "MAIN", "الرئيسية", 16);
+        AppPrefs.setText(this, R.id.txtTrending, "Trending", "الرائج", 15);
+        AppPrefs.setText(this, R.id.txtTopRated, "Top Rated", "الأعلى تقييماً", 15);
+        AppPrefs.setText(this, R.id.txtUpcoming, "Upcoming", "القادمة", 15);
+        AppPrefs.setText(this, R.id.txtPopular, "Most Popular", "الأكثر شعبية", 15);
+        AppPrefs.setText(this, R.id.txtLibraryHeader, "LIBRARY", "المكتبة", 16);
+        AppPrefs.setText(this, R.id.txtWatchList, "Watch List", "قائمة المشاهدة", 15);
+        AppPrefs.setText(this, R.id.txtWatchHistory, "Watch History", "سجل المشاهدة", 15);
+        AppPrefs.setText(this, R.id.txtBrowseHeader, "BROWSE", "استكشاف", 16);
+        AppPrefs.setText(this, R.id.txtGenres, "Genres", "الأنواع", 15);
+        AppPrefs.setText(this, R.id.txtActors, "Actors", "الممثلون", 15);
+        AppPrefs.setText(this, R.id.txtOtherHeader, "OTHER", "أخرى", 16);
+        AppPrefs.setText(this, R.id.txtSettings, "Settings", "الإعدادات", 15);
+        AppPrefs.setText(this, R.id.txtContactUs, "Contact Us", "تواصل معنا", 15);
+        AppPrefs.setText(this, R.id.txtAboutUs, "About Us", "من نحن", 15);
+        AppPrefs.setText(this, R.id.txtLogout, "Logout", "تسجيل الخروج", 15);
+    }
 }

@@ -45,4 +45,10 @@ public class TrendingActivity extends AppCompatActivity {
             }
         });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setText(this, R.id.txtScreenTitle, "Trending Movies", "الأفلام الرائجة", 20);
+    }
 }

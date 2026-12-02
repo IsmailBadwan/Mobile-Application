@@ -45,4 +45,14 @@ public class LoginActivity extends AppCompatActivity {
             }
         });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setHint(this, R.id.editEmail, "Email", "البريد الإلكتروني", 18);
+        AppPrefs.setHint(this, R.id.editPassword, "Password", "كلمة المرور", 18);
+        AppPrefs.setText(this, R.id.btnLogin, "Login", "تسجيل الدخول", 14);
+        AppPrefs.setText(this, R.id.txtForgotPassword, "Forgot Password?", "نسيت كلمة المرور؟", 14);
+        AppPrefs.setText(this, R.id.txtSignUp, "Don't have an account? Sign Up", "ليس لديك حساب؟ سجّل الآن", 14);
+    }
 }

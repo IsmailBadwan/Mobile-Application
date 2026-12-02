@@ -45,4 +45,10 @@ public class WatchListActivity extends AppCompatActivity {
             }
         });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setText(this, R.id.txtScreenTitle, "Watching Later", "المشاهدة لاحقاً", 20);
+    }
 }

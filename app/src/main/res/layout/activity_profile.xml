@@ -24,6 +24,7 @@
             android:contentDescription="Back" />
 
         <TextView
+            android:id="@+id/txtScreenTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
@@ -58,6 +59,7 @@
                 android:contentDescription="Profile Picture" />
 
             <TextView
+                android:id="@+id/txtProfileName"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="14dp"
@@ -85,6 +87,7 @@
                 android:layout_marginBottom="16dp">
 
                 <TextView
+                    android:id="@+id/txtStatsTitle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="📊 Statistics"
@@ -94,6 +97,7 @@
                     android:layout_marginBottom="12dp" />
 
                 <TextView
+                    android:id="@+id/txtStat1"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="❤️ Favorites        42"
@@ -102,6 +106,7 @@
                     android:padding="6dp" />
 
                 <TextView
+                    android:id="@+id/txtStat2"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="🔖 Watchlist        18"
@@ -110,6 +115,7 @@
                     android:padding="6dp" />
 
                 <TextView
+                    android:id="@+id/txtStat3"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="⭐ Rated        76"
@@ -118,6 +124,7 @@
                     android:padding="6dp" />
 
                 <TextView
+                    android:id="@+id/txtStat4"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="🎬 Watched        125"
@@ -136,6 +143,7 @@
                 android:padding="16dp">
 
                 <TextView
+                    android:id="@+id/txtFavGenresTitle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="🎭 Favorite Genres"
@@ -145,6 +153,7 @@
                     android:layout_marginBottom="10dp" />
 
                 <TextView
+                    android:id="@+id/txtGenre1"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="• Action"
@@ -153,6 +162,7 @@
                     android:padding="4dp" />
 
                 <TextView
+                    android:id="@+id/txtGenre2"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="• Comedy"
@@ -161,6 +171,7 @@
                     android:padding="4dp" />
 
                 <TextView
+                    android:id="@+id/txtGenre3"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="• Adventure"

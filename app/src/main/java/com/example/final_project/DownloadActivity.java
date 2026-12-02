@@ -68,4 +68,10 @@ public class DownloadActivity extends AppCompatActivity {
             }
         });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setText(this, R.id.txtScreenTitle, "Downloads", "التحميلات", 20);
+    }
 }

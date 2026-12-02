@@ -24,6 +24,7 @@
             android:contentDescription="Back" />
 
         <TextView
+            android:id="@+id/txtScreenTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
@@ -46,6 +47,7 @@
             android:padding="24dp">
 
             <TextView
+                android:id="@+id/txtAboutName"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Movie Galaxy"
@@ -55,6 +57,7 @@
                 android:layout_marginBottom="10dp" />
 
             <TextView
+                android:id="@+id/txtAboutDesc"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="Movie Galaxy is a movie discovery app that helps users browse thousands of movies, watch trailers."
@@ -63,6 +66,7 @@
                 android:layout_marginBottom="24dp" />
 
             <TextView
+                android:id="@+id/txtFeaturesTitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Features"
@@ -72,6 +76,7 @@
                 android:layout_marginBottom="10dp" />
 
             <TextView
+                android:id="@+id/txtFeature1"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="✔ Browse Movies"
@@ -80,6 +85,7 @@
                 android:layout_marginBottom="4dp" />
 
             <TextView
+                android:id="@+id/txtFeature2"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="✔ Search Movies"
@@ -88,6 +94,7 @@
                 android:layout_marginBottom="4dp" />
 
             <TextView
+                android:id="@+id/txtFeature3"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="✔ Trending"
@@ -96,6 +103,7 @@
                 android:layout_marginBottom="4dp" />
 
             <TextView
+                android:id="@+id/txtFeature4"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="✔ Top Rated"
@@ -104,6 +112,7 @@
                 android:layout_marginBottom="4dp" />
 
             <TextView
+                android:id="@+id/txtFeature5"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="✔ Upcoming"
@@ -112,6 +121,7 @@
                 android:layout_marginBottom="4dp" />
 
             <TextView
+                android:id="@+id/txtFeature6"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="✔ Favorites"
@@ -120,6 +130,7 @@
                 android:layout_marginBottom="24dp" />
 
             <TextView
+                android:id="@+id/txtDeveloperTitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Developer"
@@ -129,6 +140,7 @@
                 android:layout_marginBottom="10dp" />
 
             <TextView
+                android:id="@+id/txtDeveloperNames"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="Ismail Badwan, Motaz Inshasi, Ahmed Abo Matrood"
@@ -137,6 +149,7 @@
                 android:layout_marginBottom="24dp" />
 
             <TextView
+                android:id="@+id/txtVersion"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Version 1.0.0"
@@ -146,6 +159,7 @@
                 android:layout_marginBottom="6dp" />
 
             <TextView
+                android:id="@+id/txtThanks"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="❤️ Thank you for using Movie Galaxy!"

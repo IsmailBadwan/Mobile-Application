@@ -51,6 +51,9 @@ public class MovieAdapter extends ArrayAdapter<Movie> {
         imgHeart.setVisibility(showHeart ? View.VISIBLE : View.GONE);
         imgDownload.setVisibility(showDownload ? View.VISIBLE : View.GONE);
 
+        txtMovieName.setTextSize(AppPrefs.size(getContext(), 18));
+        txtMovieRate.setTextSize(AppPrefs.size(getContext(), 14));
+
         return convertView;
     }
 }

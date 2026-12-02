@@ -49,4 +49,11 @@ public class PopularActivity extends AppCompatActivity {
             }
         });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setText(this, R.id.txtScreenTitle, "Most Popular", "الأكثر شعبية", 20);
+        AppPrefs.setText(this, R.id.txtFilter, "Filter", "تصفية", 14);
+    }
 }

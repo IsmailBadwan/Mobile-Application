@@ -33,6 +33,8 @@ public class ActorAdapter extends ArrayAdapter<Actor> {
         imgActorPhoto.setImageResource(actor.getPhoto());
         txtActorName.setText(actor.getName());
 
+        txtActorName.setTextSize(AppPrefs.size(getContext(), 14));
+
         return convertView;
     }
 }

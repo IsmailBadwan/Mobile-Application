@@ -36,4 +36,13 @@ public class ForgotPasswordActivity extends AppCompatActivity {
             }
         });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setText(this, R.id.txtResetTitle, "Reset Your Password", "إعادة تعيين كلمة المرور", 20);
+        AppPrefs.setHint(this, R.id.editEmail, "Enter your email", "أدخل بريدك الإلكتروني", 18);
+        AppPrefs.setText(this, R.id.btnReset, "Send Reset Link", "إرسال رابط إعادة التعيين", 14);
+        AppPrefs.setText(this, R.id.txtBackToLogin, "Back to Login", "العودة لتسجيل الدخول", 14);
+    }
 }

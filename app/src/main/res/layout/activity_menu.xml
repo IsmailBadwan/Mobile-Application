@@ -24,6 +24,7 @@
             android:contentDescription="Back" />
 
         <TextView
+            android:id="@+id/txtScreenTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
@@ -47,6 +48,7 @@
 
             <!-- MAIN SECTION -->
             <TextView
+                android:id="@+id/txtMainHeader"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="MAIN"
@@ -71,6 +73,7 @@
                     android:contentDescription="Trending" />
 
                 <TextView
+                    android:id="@+id/txtTrending"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
@@ -96,6 +99,7 @@
                     android:contentDescription="Top Rated" />
 
                 <TextView
+                    android:id="@+id/txtTopRated"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
@@ -121,6 +125,7 @@
                     android:contentDescription="Upcoming" />
 
                 <TextView
+                    android:id="@+id/txtUpcoming"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
@@ -146,6 +151,7 @@
                     android:contentDescription="Most Popular" />
 
                 <TextView
+                    android:id="@+id/txtPopular"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
@@ -165,6 +171,7 @@
 
             <!-- LIBRARY SECTION -->
             <TextView
+                android:id="@+id/txtLibraryHeader"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="LIBRARY"
@@ -189,6 +196,7 @@
                     android:contentDescription="Watch List" />
 
                 <TextView
+                    android:id="@+id/txtWatchList"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
@@ -214,6 +222,7 @@
                     android:contentDescription="Watch History" />
 
                 <TextView
+                    android:id="@+id/txtWatchHistory"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
@@ -233,6 +242,7 @@
 
             <!-- BROWSE SECTION -->
             <TextView
+                android:id="@+id/txtBrowseHeader"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="BROWSE"
@@ -257,6 +267,7 @@
                     android:contentDescription="Genres" />
 
                 <TextView
+                    android:id="@+id/txtGenres"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
@@ -282,6 +293,7 @@
                     android:contentDescription="Actors" />
 
                 <TextView
+                    android:id="@+id/txtActors"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
@@ -301,6 +313,7 @@
 
             <!-- OTHER SECTION -->
             <TextView
+                android:id="@+id/txtOtherHeader"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="OTHER"
@@ -325,6 +338,7 @@
                     android:contentDescription="Settings" />
 
                 <TextView
+                    android:id="@+id/txtSettings"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
@@ -350,6 +364,7 @@
                     android:contentDescription="Contact Us" />
 
                 <TextView
+                    android:id="@+id/txtContactUs"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
@@ -375,6 +390,7 @@
                     android:contentDescription="About Us" />
 
                 <TextView
+                    android:id="@+id/txtAboutUs"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
@@ -400,6 +416,7 @@
                     android:contentDescription="Logout" />
 
                 <TextView
+                    android:id="@+id/txtLogout"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"

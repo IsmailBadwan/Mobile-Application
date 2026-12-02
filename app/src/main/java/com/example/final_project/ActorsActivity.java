@@ -47,4 +47,10 @@ public class ActorsActivity extends AppCompatActivity {
             }
         });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setText(this, R.id.txtScreenTitle, "Actors", "الممثلون", 20);
+    }
 }

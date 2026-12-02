@@ -45,4 +45,10 @@ public class TopRatedActivity extends AppCompatActivity {
             }
         });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setText(this, R.id.txtScreenTitle, "Top Rated Movies", "الأفلام الأعلى تقييماً", 20);
+    }
 }

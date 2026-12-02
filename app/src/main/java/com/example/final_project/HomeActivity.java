@@ -79,4 +79,11 @@ public class HomeActivity extends AppCompatActivity {
         });
 
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        // home stays open under menu and settings so the list has to be redrawn
+        movieAdapter.notifyDataSetChanged();
+    }
 }

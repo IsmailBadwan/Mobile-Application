@@ -24,6 +24,7 @@
             android:contentDescription="Back" />
 
         <TextView
+            android:id="@+id/txtScreenTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
@@ -47,6 +48,7 @@
 
             <!-- ACTION SECTION -->
             <TextView
+                android:id="@+id/txtActionHeader"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="ACTION"
@@ -72,6 +74,7 @@
 
             <!-- COMEDY SECTION -->
             <TextView
+                android:id="@+id/txtComedyHeader"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="COMEDY"
@@ -97,6 +100,7 @@
 
             <!-- DRAMA SECTION -->
             <TextView
+                android:id="@+id/txtDramaHeader"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="DRAMA"
@@ -122,6 +126,7 @@
 
             <!-- HISTORY SECTION -->
             <TextView
+                android:id="@+id/txtHistoryHeader"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="HISTORY"

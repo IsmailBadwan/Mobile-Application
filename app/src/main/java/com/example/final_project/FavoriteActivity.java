@@ -75,4 +75,10 @@ public class FavoriteActivity extends AppCompatActivity {
             }
         });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setText(this, R.id.txtScreenTitle, "Favorites", "المفضلة", 20);
+    }
 }

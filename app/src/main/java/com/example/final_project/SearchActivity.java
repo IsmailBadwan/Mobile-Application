@@ -23,4 +23,10 @@ public class SearchActivity extends AppCompatActivity {
             }
         });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setHint(this, R.id.editSearchInput, "Search movies...", "ابحث عن الأفلام...", 18);
+    }
 }

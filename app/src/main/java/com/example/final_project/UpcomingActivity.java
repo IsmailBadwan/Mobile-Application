@@ -38,4 +38,10 @@ public class UpcomingActivity extends AppCompatActivity {
             }
         });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setText(this, R.id.txtScreenTitle, "Coming Soon", "قريباً", 20);
+    }
 }

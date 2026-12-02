@@ -50,6 +50,8 @@ public class MovieGridAdapter extends RecyclerView.Adapter<MovieGridAdapter.View
         holder.imgCover.setImageResource(movie.getCoverImage());
         holder.txtMovieName.setText(movie.getName());
         holder.txtMovieRate.setText(movie.getRate());
+        holder.txtMovieName.setTextSize(AppPrefs.size(context, 14));
+        holder.txtMovieRate.setTextSize(AppPrefs.size(context, 15));
 
         holder.imgHeart.setOnClickListener(new View.OnClickListener() {
             @Override

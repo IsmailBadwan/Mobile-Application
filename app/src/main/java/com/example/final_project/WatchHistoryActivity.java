@@ -45,4 +45,10 @@ public class WatchHistoryActivity extends AppCompatActivity {
             }
         });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setText(this, R.id.txtScreenTitle, "Watch History", "سجل المشاهدة", 20);
+    }
 }

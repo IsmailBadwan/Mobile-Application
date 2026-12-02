@@ -46,5 +46,17 @@ public class GenresActivity extends AppCompatActivity {
         imgCover.setImageResource(R.drawable.placeholder_cover);
         txtMovieName.setText(name);
         txtMovieRate.setText(rate);
+        txtMovieName.setTextSize(AppPrefs.size(this, 18));
+        txtMovieRate.setTextSize(AppPrefs.size(this, 14));
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        AppPrefs.setText(this, R.id.txtScreenTitle, "Genres", "الأنواع", 20);
+        AppPrefs.setText(this, R.id.txtActionHeader, "ACTION", "أكشن", 16);
+        AppPrefs.setText(this, R.id.txtComedyHeader, "COMEDY", "كوميديا", 16);
+        AppPrefs.setText(this, R.id.txtDramaHeader, "DRAMA", "دراما", 16);
+        AppPrefs.setText(this, R.id.txtHistoryHeader, "HISTORY", "تاريخي", 16);
     }
 }
